@@ -2,35 +2,34 @@ Welcome to the zigbee2mqtt wiki!
 [Original](https://github.com/Koenkk/zigbee2mqtt/wiki)
 
 
-sudo curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash 
+`sudo curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash `
 
-sudo apt-get install -y nodejs git make g++ gcc
+`sudo apt-get install -y nodejs git make g++ gcc`
 
-sudo git clone https://github.com/tomsktpi/zigbee2mqtt.git /opt/zigbee2mqtt
+`sudo git clone https://github.com/tomsktpi/zigbee2mqtt.git /opt/zigbee2mqtt`
 
-sudo chown -R orangepi:orangepi /opt/zigbee2mqtt
+`sudo chown -R orangepi:orangepi /opt/zigbee2mqtt`
 
 
-cd /opt/zigbee2mqtt
-npm install
+`cd /opt/zigbee2mqtt`
+`npm install`
 
 
 
 ***
 //sudo apt-get upgrade --???
-sudo apt-get update
-sudo apt-get install python3-dev python3-setuptools python3-wheel python3-pip
-apt-get install  python3-venv
-sudo apt-get install libffi-dev
+`sudo apt-get update`
+`sudo apt-get install python3-dev python3-setuptools python3-wheel python3-pip`
+`apt-get install  python3-venv`
+`sudo apt-get install libffi-dev`
 
 
+`pyvenv-3.5 homeassistant`
+`cd homeassistant && source bin/activate`
+`~/homeassistant$ pip3 install --upgrade pip`
+`~/homeassistant$ pip3 install homeassistant`
 
-pyvenv-3.5 homeassistant
-cd homeassistant && source bin/activate
-~/homeassistant$ pip3 install --upgrade pip
-~/homeassistant$ pip3 install homeassistant
-
-hass --open-ui
+`hass --open-ui`
 
 
 
