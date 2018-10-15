@@ -22,7 +22,10 @@ Welcome to the zigbee2mqtt wiki!
 ***
 
 [Install Armbian](https://www.home-assistant.io/blog/2017/05/13/home-assistant-on-orange-pi-zero/)
-[Armbian](https://www.armbian.com/orange-pi-pc/)
+
+Armbian image for Orange Pi PC [here](https://www.armbian.com/orange-pi-pc/)
+
+
 
 //sudo apt-get upgrade --???
 
@@ -46,6 +49,18 @@ Welcome to the zigbee2mqtt wiki!
 `hass --open-ui`
 
 
+***
+ `git remote -v`
+
+`git remote rm origin` or (best) `git remote rename origin master`
+
+`git remote set-url origin https://github.com/tomsktpi/zigbee2mqtt.git`
+
+`git remote add master https://github.com/Koenkk/zigbee2mqtt.git`  if original this
+
+
+git fetch origin        # gets you up to date with origin
+git merge origin/master
 
 
 
