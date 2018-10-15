@@ -19,18 +19,28 @@ Welcome to the zigbee2mqtt wiki!
 
 ***
 //sudo apt-get upgrade --???
+
 `sudo apt-get update`
+
 `sudo apt-get install python3-dev python3-setuptools python3-wheel python3-pip`
+
 `apt-get install  python3-venv`
+
 `sudo apt-get install libffi-dev`
 
 
 `pyvenv-3.5 homeassistant`
+
 `cd homeassistant && source bin/activate`
+
 `~/homeassistant$ pip3 install --upgrade pip`
+
 `~/homeassistant$ pip3 install homeassistant`
 
 `hass --open-ui`
+
+
+
 
 
 
