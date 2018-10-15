@@ -18,6 +18,10 @@ Welcome to the zigbee2mqtt wiki!
 
 
 ***
+
+[Install Armbian](https://www.home-assistant.io/blog/2017/05/13/home-assistant-on-orange-pi-zero/)
+[Armbian](https://www.armbian.com/orange-pi-pc/)
+
 //sudo apt-get upgrade --???
 
 `sudo apt-get update`
