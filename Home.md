@@ -59,7 +59,8 @@ Armbian image for Orange Pi PC [here](https://www.armbian.com/orange-pi-pc/)
 `git remote add master https://github.com/Koenkk/zigbee2mqtt.git`  if original this
 
 
-git fetch origin        # gets you up to date with origin
+git fetch origin   _ # gets you up to date with origin_
+
 git merge origin/master
 
 
