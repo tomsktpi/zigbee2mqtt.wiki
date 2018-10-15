@@ -13,6 +13,8 @@ Welcome to the zigbee2mqtt wiki!
 
 `cd /opt/zigbee2mqtt`
 
+`sudo apt-get install python-dev`
+
 `npm install`
 
 
