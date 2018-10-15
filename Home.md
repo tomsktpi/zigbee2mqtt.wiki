@@ -12,6 +12,7 @@ Welcome to the zigbee2mqtt wiki!
 
 
 `cd /opt/zigbee2mqtt`
+
 `npm install`
 
 
