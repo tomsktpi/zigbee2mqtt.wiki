@@ -50,18 +50,35 @@ Armbian image for Orange Pi PC [here](https://www.armbian.com/orange-pi-pc/)
 
 
 ***
+
+
+Configuring a remote for a [fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
+
  `git remote -v`
 
-`git remote rm origin` or (best) `git remote rename origin master`
+ `git remote rename origin upstream` if nessessary
 
 `git remote set-url origin https://github.com/tomsktpi/zigbee2mqtt.git`
 
-`git remote add master https://github.com/Koenkk/zigbee2mqtt.git`  if original this
+`git remote add upstream https://github.com/Koenkk/zigbee2mqtt.git`  if original this
 
 
-git fetch origin   _ # gets you up to date with origin_
+example:
+git remote -v
+origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
+origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
+upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
+upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 
-git merge origin/master
+[syncing-a-fork](https://help.github.com/articles/syncing-a-fork/)
+
+`git fetch upstream`
+
+`git checkout master`
+
+`git merge upstream/master`
+
+`git push`
 
 
 
