@@ -63,12 +63,17 @@ Configuring a remote for a [fork](https://help.github.com/articles/configuring-a
 `git remote add upstream https://github.com/Koenkk/zigbee2mqtt.git`  if original this
 
 
-example:
-git remote -v
-origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
-origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
-upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
-upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
+> example:
+> git remote -v
+
+> origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
+
+> origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
+
+> upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
+
+> upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
+
 
 [syncing-a-fork](https://help.github.com/articles/syncing-a-fork/)
 
