@@ -31,11 +31,7 @@ Armbian image for Orange Pi PC [here](https://www.armbian.com/orange-pi-pc/)
 
 `sudo apt-get update`
 
-`sudo apt-get install python3-dev python3-setuptools python3-wheel python3-pip`
-
-`apt-get install  python3-venv`
-
-`sudo apt-get install libffi-dev`
+`sudo apt-get install python3-dev python3-setuptools python3-wheel python3-pip python3-venv libffi-dev`
 
 
 `pyvenv-3.5 homeassistant`
