@@ -45,11 +45,22 @@ Armbian image for Orange Pi PC [here](https://www.armbian.com/orange-pi-pc/)
 `hass --open-ui`
 
 For Ubuntu 14
+
+sudo apt-get install build-essential libssl-dev libffi-dev python3.6-dev
+
 python3.6 -m venv --without-pip homeassistant
+
 source homeassistant/bin/activate
+
 curl https://bootstrap.pypa.io/get-pip.py | python
+
 deactivate
+
 source homeassistant/bin/activate
+
+pip3 install homeassistant
+
+
 
 
 ***
